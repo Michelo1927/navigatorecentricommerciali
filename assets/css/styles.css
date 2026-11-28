@@ -256,18 +256,18 @@ body[data-screen]:not([data-screen="mall"]) #cookiePrefsBtn {
 }
 
 .mall-logo {
-    font-size: 32px;
+    font-size: 38px;
     flex-shrink: 0;
     line-height: 1;
-    width: 56px;
+    width: 68px;
     display: flex;
     align-items: center;
     justify-content: center;
 }
 
 .mall-logo img {
-    width: 56px;
-    height: 56px;
+    width: 68px;
+    height: 68px;
     object-fit: contain;
 }
 
